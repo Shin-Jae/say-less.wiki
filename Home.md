@@ -7,6 +7,6 @@
 - The challenge is to try to effectively answers a Users questions with minimal characters
 - The point is to get to the point
 
-[SayLess Schema](https://github.com/Shin-Jae/Gist/wiki/Database-Schema)
+[DB Schema](https://github.com/Shin-Jae/say-less/wiki/Database-Schema)
 
-[Feature List](https://github.com/Shin-Jae/Gist/wiki/Feature-List)
+[Feature List](https://github.com/Shin-Jae/say-less/wiki/Feature-List)
